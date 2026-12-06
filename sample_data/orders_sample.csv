@@ -1,0 +1,14 @@
+order_id,order_date,customer,region,product,quantity,unit_price,discount,status
+1001,2026-10-01,Asha Traders,West,Notebook A5,20,45,0,Delivered
+1002,2026-10-01,Blue Leaf Co,North,Water Bottle 1L,15,120,5,Delivered
+1003,2026-10-02,Asha Traders,West,Pen Pack,50,30,,Delivered
+1004,2026-10-02,Crest Mart,South,Notebook A5,12,45,0,Cancelled
+1005,2026-10-03,,East,Desk Lamp,3,899,10,Delivered
+1006,2026-10-03,Blue Leaf Co,North,Pen Pack,40,30,0,Delivered
+1007,2026-10-04,Delta Stores,South,Water Bottle 1L,"18",120,,Pending
+1008,2026-10-04,Crest Mart,South,Desk Lamp,2,899,0,Delivered
+1009,2026-10-05,Asha Traders,West,Notebook A5,500,45,0,Delivered
+1010,2026-10-05,Delta Stores,,Pen Pack,25,30,,Delivered
+1011,2026-10-06,Blue Leaf Co,North,Notebook A5,-4,45,0,Returned
+1012,2026-10-06,Crest Mart,South,Water Bottle 1L,10,120,5,Delivered
+1006,2026-10-03,Blue Leaf Co,North,Pen Pack,40,30,0,Delivered
